@@ -1,0 +1,21 @@
+# Archivos compilados
+*.class
+*.jar
+*.war
+
+# Directorios de compilación
+target/
+build/
+out/
+
+# Archivos de IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Otros
+*.log
+*.tmp
